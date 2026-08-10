@@ -1,0 +1,10 @@
+outputs/
+wandb/
+__pycache__/
+*.pyc
+.DS_Store
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+dist/
+build/

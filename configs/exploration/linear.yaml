@@ -1,0 +1,5 @@
+type: linear
+# DQN: ε (1.0→0.05) / PPO・A2C: ent_coef に同じ形状を適用（要オーバーライド推奨）
+initial: 1.0
+final: 0.05
+fraction: 0.5

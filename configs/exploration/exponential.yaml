@@ -1,0 +1,4 @@
+type: exponential
+initial: 1.0
+final: 0.05
+decay_rate: 5.0

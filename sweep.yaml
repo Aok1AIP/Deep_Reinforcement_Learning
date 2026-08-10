@@ -1,0 +1,20 @@
+program: src/train.py
+method: bayes
+metric:
+  name: eval/mean_reward
+  goal: maximize
+parameters:
+  algorithm.hparams.learning_rate:
+    distribution: log_uniform_values
+    min: 1.0e-5
+    max: 1.0e-3
+  algorithm.hparams.gamma:
+    min: 0.9
+    max: 0.999
+command:
+  - ${env}
+  - python
+  - src/train.py
+  - algorithm=dqn
+  - env=minigrid_state
+  - ${args_no_hyphens}

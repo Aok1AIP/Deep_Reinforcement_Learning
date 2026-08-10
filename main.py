@@ -1,5 +1,8 @@
 def main():
-    print("Hello from deep-reinforcement-learning!")
+    """Delegate to the Hydra training entry point."""
+    from src.train import main as train_main
+
+    train_main()
 
 
 if __name__ == "__main__":

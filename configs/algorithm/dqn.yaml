@@ -1,0 +1,15 @@
+name: dqn
+# factory が obs_type に応じて上書きする
+policy: MlpPolicy
+hparams:
+  learning_rate: 1.0e-4
+  # image(84×84) ではメモリ圧迫しやすい。必要なら CLI で増減
+  buffer_size: 50000
+  learning_starts: 1000
+  batch_size: 32
+  tau: 1.0
+  gamma: 0.99
+  train_freq: 4
+  gradient_steps: 1
+  target_update_interval: 1000
+  verbose: 1
